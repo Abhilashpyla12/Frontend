@@ -1,0 +1,1 @@
+Good morning, team. We have begun training on full-stack development, with a focus on the frontend, effective immediately. Please read and understand the provided resource, https://developer.mozilla.org/en-US/docs/Learn_web_development, for today's assignment.
